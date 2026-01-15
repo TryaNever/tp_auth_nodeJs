@@ -1,0 +1,24 @@
+{
+  "name": "tp_auth_nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/TryaNever/tp_auth_nodeJs#readme",
+  "bugs": {
+    "url": "https://github.com/TryaNever/tp_auth_nodeJs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryaNever/tp_auth_nodeJs.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "express": "^5.2.1"
+  }
+}
